@@ -1,0 +1,5 @@
+_site/
+.jekyll-cache/
+.DS_Store
+# test pages stay on this computer
+prototypes/
